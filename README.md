@@ -1,9 +1,11 @@
-# Documents
+**English** · [简体中文](README.zh-CN.md)
 
-这里记录一些本人平时开发所写的个人文档和资料
+# Engineering notes
 
-This place has some documents which is written by myself during the devlopment
+I kept these notes while building applications and learning how to run them. The examples reflect the tools I used at the time.
 
-当然你可以前往我的个人网站 www.lomofu.com ，哪里会有更多更详细的文章
+- **Programming** — [Java](java/), [frontend](frontend/), [data structures and algorithms](data-structure%26algorithm/)
+- **Operations** — [DevOps](devops/), [Kubernetes](kubernetes/), [security](security/)
+- **Study material** — [machine learning](ml/), [software reengineering](software%20reengineering/), [templates](template/)
 
-Of course! You can look up my website www.lomofu.com which has more great articles.
+More writing at [lomofu.com](https://lomofu.com/).
